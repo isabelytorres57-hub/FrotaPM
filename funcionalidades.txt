@@ -1,0 +1,9 @@
+Inclui:
+- Dashboard profissional
+- CRUD completo
+- Auditoria
+- Indicadores de custo e disponibilidade
+- Relatórios PDF e Excel
+- Rastreamento em tempo real
+- Controle de usuários e permissões
+- Estrutura inicial de banco de dados
